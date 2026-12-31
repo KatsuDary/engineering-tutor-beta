@@ -1,0 +1,9 @@
+{
+  "name": "engineering-tutor-beta",
+  "version": "0.1.0-beta",
+  "description": "Versão beta: resolve exercícios de Engenharia Civil passo a passo, com unidades e verificação.",
+  "author": {
+    "name": "Vitor"
+  },
+  "license": "Proprietary"
+}
